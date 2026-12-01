@@ -13,7 +13,7 @@
 
 Small costs creep in and nobody reads the bank feed line by line. Ask your AI assistant to find your money leaks, and it reads the last few complete months of debits, groups them by the vendor company behind each payment, and works out how often each vendor charges you. The vendor is an exact company identity, never the memo text on the line, so one vendor that shows up under two labels stays one vendor.
 
-Three things get flagged. A duplicate is the same amount to the same vendor a few days apart. A price rise is a fixed-price charge that came in higher than the price before it. A new recurring vendor is a company that had never charged you in the months before and now charges on a schedule. The first two list the charges themselves, with the amounts your bank shows. The skill adds no overpaid amount and no total, because no Well tool computes those figures yet. The third is a cost to decide on, listed with its latest amount and never called recoverable.
+Three things get flagged. A duplicate is the same amount to the same vendor a few days apart. A price rise is a fixed-price charge that came in higher than the price before it. A new recurring vendor is a company that had never charged you in the months before and now charges on a schedule. The first two list the charges themselves, with the amounts your bank shows. The skill adds no overpaid amount and no total. The third is a cost to decide on, listed with its latest amount and never called recoverable.
 
 The skill is careful about what it will not call a leak. A bill that changes every month, such as usage based hosting, is counted and not tested for price rises. A vendor that charges the same amount several times a week as a matter of course is not a duplicate. A charge followed by a credit from the same vendor stays on the list, with the credit beside it. Rows the bank synced twice are dropped before anything is compared.
 
@@ -41,7 +41,7 @@ A: It reads the last three complete months for leaks and the six months before t
 A: A credit from the same vendor after the charge keeps the line on the list, with the credit's date and amount beside it. The skill does not judge whether the credit covers the charge, so check the amounts yourself.
 
 **Q: Why are some transactions not scanned?**
-A: A row with no direction, no vendor company, or a payment that never settled cannot be compared fairly. The skill counts each group and reports the counts beside the result, so you can tell a clean scan from a thin one.
+A: A row with no direction, no vendor company, or a payment that never settled cannot be compared fairly. The skill leaves those rows out of the check and says in one plain sentence how many payments it read and that some were left out, so you can tell a clean scan from a thin one.
 
 **Q: What if I pay vendors in several currencies?**
 A: Each charge keeps its own currency, and you get one list per currency. The skill converts nothing and never adds two currencies together.
