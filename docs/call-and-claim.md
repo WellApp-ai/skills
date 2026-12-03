@@ -11,9 +11,9 @@
 
 ## What it does
 
-Ask Well to claim a refund or a compensation, and it starts from your records: the invoice or booking from that business, and the debits your bank shows to it. Every fact in the claim comes with its date, its amount and the record behind it. When Well holds no invoice and no debit for the business, it asks you for the booking or the invoice before it writes anything.
+Ask Well to claim a refund or a compensation, and it starts from your records: the invoice or booking from that business, and the debits your bank shows to it. Every fact in the claim comes with its date, its amount and the record behind it. When Well holds no invoice and no debit for the business, it asks you for the booking or the invoice before it writes anything, except for a flight compensation, where a booking or delay mail, a boarding pass or a booking is the record of the flight.
 
-A right is named only when every fact it needs is in your records or in what you tell it. A flight delayed by 3 hours or more, from an airport in the EU, is named under the EU rule for air passengers, with the airline's right to refuse for extraordinary circumstances stated beside it. When a fact is missing, the right is marked to confirm and the missing fact is named. The claim never states an amount that no record holds, and never says the money will come back.
+A right is named only when every fact it needs is in your records or in what you tell it. A flight delayed by 3 hours or more, from an airport in the EU, is named under the EU rule for air passengers, with the airline's right to refuse for extraordinary circumstances stated beside it. When a fact is missing, the right is marked to confirm and the missing fact is named. For that flight, Well computes the compensation per passenger from the distance between the two airports and the delay, by the table of the EU rule. The claim never states another amount that no record holds, and never says the money will come back.
 
 When a call is the faster way, the skill writes the script you read: who you are, the reference, the facts, what you ask, and what to note. Well does not place the call. In Well's chat and on WhatsApp the claim email goes out from your Gmail only after you confirm it on the confirmation Well shows. In an outside AI assistant, you get the draft and send it from your own mail app.
 
@@ -32,7 +32,7 @@ A: No. It writes the script you read on the call: who you are, the reference, th
 A: Only a right whose facts are all in your records or in what you tell it, such as the EU rule for a flight that arrived 3 hours or more late, or a card dispute for a card payment. When a fact is missing, it marks the right to confirm and names the missing fact.
 
 **Q: Will it tell me how much I will get?**
-A: No. It asks for the amount a record shows, such as the invoice total for a refund. For a flight compensation it states no figure, because the amount depends on the flight distance and the delay, and the airline sets it. The business or the bank decides.
+A: For a refund, it asks for the amount a record shows, such as the invoice total. For a flight compensation under the EU rule, Well computes the amount due per passenger from the distance between the two airports and the delay, by the table of the rule, and the airline can still refuse for extraordinary circumstances. The business or the bank decides.
 
 **Q: What if Well has no invoice for it?**
 A: It says what it looked for and asks you for the booking or the invoice. It writes no claim on a purchase it cannot see.
