@@ -1,6 +1,6 @@
 ---
 name: "confirm-my-company"
-description: "Resolve which company in a Well workspace is the user's own legal entity (the `own_company` pointer that decides which side of an invoice is a payable and which is a receivable), fold in its duplicate records, and hand the confirmed identity off as a typed result. When asked to persist it, set the anchor via `well_set_own_company` on the user's explicit confirmation, then ask once for its country, fiscal year and legal form. Setting the anchor is an accounting-critical, admin-only write, never inferred. Use when asked \"which company is mine\" or \"set our company to X\", or when the anchor is unset."
+description: "Resolve which company in a Well workspace is the user's own legal entity (the `own_company` pointer that decides which side of an invoice is a payable and which is a receivable), fold in its duplicate records, and hand the confirmed identity off as a typed result. When asked to persist it, set the anchor via `well_set_own_company`, then ask once for its country, fiscal year and legal form. Setting the anchor is an accounting-critical, admin-only write, never inferred. Use when asked \"which company is mine\" or \"set our company to X\", or when the anchor is unset."
 license: PolyForm-Perimeter-1.0.0
 ---
 

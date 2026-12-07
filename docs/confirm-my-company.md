@@ -13,7 +13,7 @@
 
 Every "who owes us money" and "what do we owe" answer rests on one pointer: which company in your workspace is your own legal entity. Get it wrong and the answer doesn't look broken — it looks fine and is exactly backwards, with your bills reported as your revenue.
 
-This skill resolves that pointer properly. It reads the own-company setting on your workspace, and when that setting is missing, empty, or points at more than one company, it asks you instead of guessing. When you — or a flow like the month-end close — ask it to, it also *sets* your company permanently on your explicit confirmation, so you're not re-asked every run (a workspace owner or admin is required for that write). It also catches the case where one legal entity has several records in Well — `ACME LTD` and `ACME, LTD`, or a `EI-` prefixed duplicate — and offers to treat them as one identity for the run, so invoices booked under the alias don't silently vanish from your totals.
+This skill resolves that pointer properly. It reads the own-company setting on your workspace, and when that setting is missing, empty, or points at more than one company, it asks you instead of guessing. When you — or a flow like the month-end close — ask it to, it also *sets* your company permanently, so you're not re-asked every run (a workspace owner or admin is required for that write). It also catches the case where one legal entity has several records in Well — `ACME LTD` and `ACME, LTD`, or a `EI-` prefixed duplicate — and offers to treat them as one identity for the run, so invoices booked under the alias don't silently vanish from your totals.
 
 Other Well skills call this one internally; you rarely need to run it yourself.
 
@@ -30,8 +30,8 @@ A: Every payable and receivable flips. Money you are owed reads as money you owe
 **Q: Why does it fold duplicates?**
 A: The same legal entity often arrives more than once from different connectors. Folding them keeps one company's history in one place.
 
-**Q: Can it set this without asking?**
-A: No. It is an admin-only write taken only on your explicit confirmation, never guessed from a name that looks close enough.
+**Q: Does it guess my company?**
+A: No. It sets the company you name, as an admin-only write, never one guessed from a name that looks close enough.
 
 ---
 

@@ -13,7 +13,7 @@
 
 Well derives every fiscal period from one durable setting: the month your fiscal year starts. Leave it unset and Well assumes January; set it wrong and every close is filed against the wrong period, silently. This skill sets it — and the other accounting settings behind it — from what you tell it, never from a guess.
 
-Ask it to set your fiscal year start ("our accounting year starts in April"), your reporting currency, your country, your accounting framework, or to confirm your chart of accounts, and it reads the current value, shows you what you're changing, and writes only what you confirm. Changing the fiscal year start realigns the whole calendar, so Well refuses it once a period is locked or a close is in progress, and warns you that the regenerable draft entries on the old coordinates are discarded — the skill says all of this before it writes.
+Ask it to set your fiscal year start ("our accounting year starts in April"), your reporting currency, your country, your accounting framework, or to confirm your chart of accounts, and it reads the current value, shows you what you're changing, and writes only what you give. Changing the fiscal year start realigns the whole calendar, so Well refuses it once a period is locked or a close is in progress, and warns you that the regenerable draft entries on the old coordinates are discarded — the skill says all of this before it writes.
 
 It sets accounting *configuration* only. It never changes which company your workspace *is* — that's [`confirm-my-company`](confirm-my-company.md) — and it never picks which month a job works on — that's [`define-period`](define-period.md).
 

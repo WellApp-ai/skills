@@ -7,7 +7,7 @@
 
 # Declare a new hire
 
-**Lay out what a new hire needs before day one in the country you hire in, name the forms to collect and the notices to hand over, and, on your explicit yes, record the person in Well and file the signed contract as a document.**
+**Lay out what a new hire needs before day one in the country you hire in, name the forms to collect and the notices to hand over, and offer to record the person in Well and file the signed contract as a document.**
 
 ## What it does
 
@@ -15,7 +15,7 @@ The clocks on a first hire are short and they run from the start date. In Belgiu
 
 This skill reads which country you employ in from your own company and your accounting settings, then lays out three lists for that country: what has to be declared and where, which forms the employee fills in and hands back, and which written notices you owe them in writing. It names each one the way it is spoken about locally, so a W-4, a Personalfragebogen, a modulo detrazioni, a Modelo 145 or a registre unique du personnel is easy to match against what is on your desk.
 
-Then it offers a narrow write. On your explicit yes it records the person in Well with their name and job title, adds a work email or phone as a contact channel, and points you at the drop zone where the signed contract is filed as a document in the workspace.
+Then it offers a narrow write. When you take it up, it records the person in Well with their name and job title, adds a work email or phone as a contact channel, and points you at the drop zone where the signed contract is filed as a document in the workspace.
 
 What it will not do is the reason to trust it. This skill never files a statutory return or a hire declaration. It does not submit to net-entreprises, socialsecurity.be, co.lavoro.gov.it, the SV-Meldeportal, Sistema RED or a state new hire portal, and nothing here opens, fills or sends a government form. Well holds no field for a social security number, a NIR, a Sozialversicherungsnummer, a codice fiscale, a birth date, a nationality or a Krankenkasse, so those are named as things to collect outside Well and are never asked for in a session. Uploading the signed contract stores and classifies it, it does not read the start date, the hours or the salary into a record. And there is no countdown: the timing is written guidance, not a clock that will warn you.
 

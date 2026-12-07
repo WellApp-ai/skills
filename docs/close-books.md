@@ -27,8 +27,8 @@ It only advances on what's ready. The bank feed is the one connection the close 
 **Q: Does it lock the period?**
 A: No, by design. It takes the close all the way to the approval, and the final lock is a first-party click inside Well.
 
-**Q: What does it ask before doing?**
-A: Retrying a reconciliation and queuing a supplier invoice fetch both need an explicit yes, because they reach beyond your books.
+**Q: Does it reach beyond my books?**
+A: Only to retry a reconciliation or queue a supplier invoice fetch, each through its own tool call.
 
 **Q: What if a blocker cannot be cleared?**
 A: It says so and leaves the period open. A close that hides an unresolved gap is worse than one that stays honest about it.

@@ -15,11 +15,11 @@ Say "work through my accounting items" and the assistant takes the open items We
 
 Well never asks you which bank account a statement belongs to, which workspace a document belongs to, or whether two invoices are the same. It decides from the records it holds and says its reason in one clause. When nothing it holds settles one, the item stays with Well.
 
-For each item it states the amount or reference and what Well proposes. Each resolution goes through a confirmation card that you approve before it writes. Items that need the web app come back with a link, because Well does not decide them in chat.
+For each item it states the amount or reference and what Well proposes. Each resolution is one write with its own tool. Items that need the web app come back with a link, because Well does not decide them in chat.
 
 A tail-match or folded-edge review is never closed by a status change. Its decision is a choice you make, so it goes to you with its link.
 
-Each confirmed resolution writes one item with the tool that item names, then the list is read again so the count drops as you go.
+Each resolution writes one item with the tool that item names, then the list is read again so the count drops as you go.
 
 ## Required data in Well
 
@@ -28,7 +28,7 @@ Each confirmed resolution writes one item with the tool that item names, then th
 ## FAQ
 
 **Q: Does it resolve everything without asking?**
-A: No. Each resolution asks you to confirm it first, in a card you approve in the conversation. An item Well cannot settle alone stays open for you.
+A: No. Well resolves each item it can settle and leaves an item only you can decide open for you.
 
 **Q: What is a folded-edge or tail-match review?**
 A: Two kinds of item where Well needs your decision on the account, not a status change. The skill hands them to you with a link so you can decide in the app.

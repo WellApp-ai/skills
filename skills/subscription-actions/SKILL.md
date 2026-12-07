@@ -1,6 +1,6 @@
 ---
 name: "subscription-actions"
-description: "Act on a subscription the person names or picks by number from a recap: cancel it, ask for a lower price, or contest a double debit. It reads the supplier's bank debits first and states the facts. A cancellation or a contest goes first to the Well extension on the supplier's own site; the email to the supplier is the fallback, and a price request is an email. A cancellation puts the notice date and the end of service first, from a contract on file only. A double debit is contested only when confirmed; else its draft stays unsent. It never promises an amount and starts or sends nothing without the person's confirmation. Use to cancel or renegotiate a subscription or dispute a double debit (Figma), not insurance."
+description: "Act on a subscription the person names or picks by number from a recap: cancel it, ask for a lower price, or contest a double debit. It reads the supplier's bank debits first and states the facts. A cancellation or a contest goes first to the Well extension on the supplier's own site; the email to the supplier is the fallback, and a price request is an email. A cancellation puts the notice date and the end of service first, from a contract on file only. A double debit is contested only when the bank shows two separate debits; else its draft stays unsent. It never promises an amount. Use to cancel or renegotiate a subscription or dispute a double debit (Figma), not insurance."
 license: PolyForm-Perimeter-1.0.0
 ---
 

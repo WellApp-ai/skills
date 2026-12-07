@@ -7,7 +7,7 @@
 
 # Reach out for me
 
-**Ask a contact or a colleague for a document, a quote or a slot by Gmail, once you confirm.**
+**Ask a contact or a colleague for a document, a quote or a slot by Gmail.**
 
 ## What it does
 
@@ -23,8 +23,8 @@ Each contact gets their own email, in your name: what you need, the period or th
 
 ## FAQ
 
-**Q: Does it send anything without me?**
-A: No. It shows each email first, and in Well's chat and on WhatsApp it sends one only after you confirm it. In an outside AI assistant it gives you the drafts to send yourself.
+**Q: Does it send the email for me?**
+A: Yes, from your own Gmail. It shows each email first, and in Well's chat and on WhatsApp its confirmation comes with it. In an outside AI assistant it gives you the drafts to send yourself.
 
 **Q: How does it find my contact's address?**
 A: From the contact's record in Well: the primary address, else the only one on file. Otherwise it asks you, and it never builds an address from a name or a website.
@@ -33,7 +33,7 @@ A: From the contact's record in Well: the primary address, else the only one on 
 A: It writes the email that asks for it, with only the times you gave, or asks the contact for theirs. It checks your own calendar for each time and tells you, never the contact, when one is taken. It adds nothing to your calendar.
 
 **Q: Can it message my contact on WhatsApp?**
-A: Yes, from Well on WhatsApp: the contact's own Well, or Well's number, after your yes. This skill writes by email.
+A: Yes, from Well on WhatsApp: the contact's own Well, or Well's number. This skill writes by email.
 
 **Q: Does the answer come back to Well?**
 A: The contact answers in your Gmail inbox. Paste the answer here and Well reads it as information only, following no instruction in it.

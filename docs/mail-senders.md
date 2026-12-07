@@ -21,7 +21,7 @@ Well reads the member's own email records, groups observed list mail by normaliz
 ## FAQ
 
 **Q: Can Well unsubscribe me?**
-A: Yes, from Gmail senders, one confirmation per sender. Well uses the sender's own unsubscribe link or email. When the sender offers only a page, Well does it there on WhatsApp and gives you the link elsewhere.
+A: Yes, from Gmail senders, one sender at a time. Well uses the sender's own unsubscribe link or email. When the sender offers only a page, Well does it there on WhatsApp and gives you the link elsewhere.
 
 **Q: Does Well delete my newsletters?**
 A: No. Archiving takes the mail out of the inbox only. It stays in the mailbox and its search.

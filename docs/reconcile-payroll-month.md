@@ -7,13 +7,13 @@
 
 # Reconcile the payroll month
 
-**Read one month's payslips and the bank transactions that paid them, name every payslip with no matching debit and every payroll debit with no payslip, and, on your explicit yes, categorise and post those debits as net salaries, employer social charges or wage withholding.**
+**Read one month's payslips and the bank transactions that paid them, name every payslip with no matching debit and every payroll debit with no payslip, and categorise and post those debits as net salaries, employer social charges or wage withholding.**
 
 ## What it does
 
 Every jurisdiction runs the same monthly moment with different paperwork. A founder in France never sees the declaration, only the two debits that follow it. A founder in Germany watches eight funds take eight amounts. A founder in Italy reconciles the accountant's monthly cost summary by hand. The question underneath is always the same one: did last month's payroll actually go out, and is it booked.
 This skill answers that from two reads. It takes the payslips Well holds for the month you pin, with the four amounts a payslip prints (gross pay, tax withheld, social contributions, net pay), and it takes the month's bank transactions with the counterparty behind each one. It then names two lists: payslip amounts with no matching debit, and payroll debits with no payslip. Both lists are stated with the dates and the counterparties, so you can see at once whether something is late or simply missing.
-The write is narrow and gated. On your explicit yes, a confirmed debit gets a category (net salaries, employer social charges, or wage withholding) and a ledger account, so it stops blocking the close. That is all that persists. The match itself is computed in the run and reported, not stored, so asking again next month recomputes it from the rows as they stand then.
+The write is narrow. A debit it can place gets a category (net salaries, employer social charges, or wage withholding) and a ledger account, so it stops blocking the close. That is all that persists. The match itself is computed in the run and reported, not stored, so asking again next month recomputes it from the rows as they stand then.
 It is honest about its edges. It reads payslip header totals, not the individual lines, so the employer side of a payslip is reconciled from the bank transaction's category rather than from a line split. It takes the payslip as issued and never recomputes gross to net or checks a contribution rate. It records no hours: if hours matter, it reads what a payslip printed. And it never files anything. The declaration, the deposit and the portal stay yours.
 
 ## Required data in Well
@@ -32,7 +32,7 @@ A: No, and it never will from here. Well reads the bank debit that follows a fil
 A: United States: pay statements and the payroll register are read from a document you hold; the federal tax deposit (EFTPS) and NYS-1 are only named, so you know what is due and can check the debit landed. Germany: the Entgeltabrechnung and the Lohnjournal are read; the Lohnsteueranmeldung and the Beitragsnachweis are named. Belgium: the fiche de paie is read; the 274 précompte professionnel and the quarterly DmfA are named. Italy: the cedolino, the monthly staff cost summary and the distinta netti are read; the F24 for withholding and contributions is named. Spain: the nomina is read; the RLC and RNT contribution filings and Modelo 111 are named. France: the bulletin de paie is read; the monthly DSN and prélèvement à la source are named. Read means Well takes the amounts from a document you gave it. Named means Well tells you it is due and looks for the matching debit, nothing more.
 
 **Q: Is the payslip to bank match saved?**
-A: No. The match is computed in the run and reported to you. What persists is the category and the ledger account you confirmed on a bank transaction. Ask again next month and the match is recomputed from the rows as they stand then.
+A: No. The match is computed in the run and reported to you. What persists is the category and the ledger account set on a bank transaction. Ask again next month and the match is recomputed from the rows as they stand then.
 
 **Q: Does it split employer charges from employee deductions?**
 A: Not from the payslip. The per line employer versus employee side is not readable on the payslip records, so the employer leg is placed from the bank transaction's own category instead. A payslip with no separate employer total contributes nothing to that side.

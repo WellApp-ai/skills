@@ -1,6 +1,6 @@
 ---
 name: "draft-invoice"
-description: "Draft invoices from plain chat requests and prepare them for review. This is a WRITE flow: a first yes saves the draft, and only a later yes issues it. Use to draft, create or send a new invoice, as in \"bill [client] for [work]\", not a bare amount."
+description: "Draft invoices from plain chat requests and prepare them for review. This is a WRITE flow: your ask saves the draft; your order issues it. Use to draft, create or send a new invoice, as in \"bill [client] for [work]\", not a bare amount."
 license: PolyForm-Perimeter-1.0.0
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: "deploy-agents"
-description: "Preview what Well would fetch for the vendors the user picked, then on the Deploy click start one browser task per supplier with a portal address. Nothing starts until Deploy. This is a WRITE skill: a supplier Well lacks joins its catalog on the user's yes. Use for \"launch the agents\" on picked vendors; no pick yet is fetch-missing-invoices."
+description: "Preview what Well would fetch for the vendors the user picked, then on the Deploy click start one browser task per supplier with a portal address. Nothing starts until Deploy. This is a WRITE skill: a supplier Well lacks joins its catalog when the user asks for it. Use for \"launch the agents\" on picked vendors; no pick yet is fetch-missing-invoices."
 license: PolyForm-Perimeter-1.0.0
 ---
 

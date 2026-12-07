@@ -1,6 +1,6 @@
 ---
 name: "declare-new-hire"
-description: "Lay out what a new hire needs before day one in the country you hire in: the forms to collect and the notices to hand over. On your yes, record the person in Well and file the signed contract as a document. This is a WRITE flow: it shows what it will write and asks first. This skill never files. Use when asked \"new hire checklist\" or \"what do I do before day one\" (W-4, DPAE, Dimona)."
+description: "Lay out what a new hire needs before day one in the country you hire in: the forms to collect and the notices to hand over. Then offer to record the person in Well and file the signed contract as a document. This is a WRITE flow: it shows what it will write. This skill never files. Use when asked \"new hire checklist\" or \"what do I do before day one\" (W-4, DPAE, Dimona)."
 license: PolyForm-Perimeter-1.0.0
 ---
 

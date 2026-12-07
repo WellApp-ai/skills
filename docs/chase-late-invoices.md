@@ -23,7 +23,7 @@ Nothing is sent automatically. Every message comes back as a draft for you to re
 ## FAQ
 
 **Q: Does this actually send the message?**
-A: Only after you approve it. It drafts a message per customer and hands it to you to review, edit, and send yourself. For a customer you name or pick, the draft opens as an email card, and your own press on that card sends it. On WhatsApp, Well shows the email (recipient, subject and the whole text) on a confirmation, and sends it from your own Gmail or Outlook only when you tap Confirmer. When your mailbox cannot send, the draft comes first with a link that opens it in your own mail app.
+A: It drafts a message per customer and hands it to you to review, edit, and send yourself. For a customer you name or pick, the draft opens as an email card, and your own press on that card sends it. On WhatsApp, Well shows the email (recipient, subject and the whole text) on a confirmation, and sends it from your own Gmail or Outlook only when you tap Confirmer. When your mailbox cannot send, the draft comes first with a link that opens it in your own mail app.
 
 **Q: How are customers ranked?**
 A: By a score: the amount overdue multiplied by the days the oldest of those invoices is past due, so the customers who owe the most for the longest come first. Each customer's historical paid revenue is shown alongside the score as a separate signal, in case you want to weigh a long-standing client differently.
