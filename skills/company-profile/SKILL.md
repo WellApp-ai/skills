@@ -1,6 +1,6 @@
 ---
 name: "company-profile"
-description: "Build or refresh the sourced dossier of one company: a supplier, a client, a bank, the member's own company, or a tool the workspace uses. It resolves the company and its duplicates first, reads what Well holds, the stored registry answer and each connected tool's record, then public registers, checks for wrong data, and returns a brief of at most 8 lines with gaps. It proposes merges, links and fixes. It answers \"brief me on this tool before the renewal\" and \"customer 360\". Not for a person (that is people-book) and not to pay a bill. Use for \"what do we know about this supplier\" or \"fiche de cette société\"."
+description: "Build or refresh the sourced dossier of one company: a supplier, a client, a bank, the member's own company, or a tool the workspace uses. It resolves the company and its duplicates first, reads what Well holds, the stored registry answer and each connected tool's record, then public registers, checks for wrong data, and returns a brief of at most 8 lines with gaps. It proposes merges, links and fixes. It answers \"brief me on this tool before the renewal\" and \"customer 360\". Not for a person (that is people-book) and not to pay a bill. Also resolves which company is the person's own and gives and saves its facts (SIREN, SIRET, NAF code, share capital): \"which company is mine\", \"set our company to X\", \"mes infos société\". Use for \"what do we know about this supplier\", \"fiche de cette société\" or my company's facts."
 license: PolyForm-Perimeter-1.0.0
 ---
 

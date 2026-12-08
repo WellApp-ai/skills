@@ -1,6 +1,6 @@
 ---
 name: "cash-flow-waterfall"
-description: "Show where the cash went: a bridge from the opening cash to the closing cash, built from the workspace's own balances and transactions, with any gap between them reported. Use when asked \"where did the cash go\" or \"why did our balance change\", not a forecast."
+description: "Show where the cash went: a bridge from the opening cash to the closing cash, built from the workspace's own balances and transactions, with any gap between them reported. Use for \"where did the cash go\", \"why did our balance change\"; not a forecast or runway."
 license: PolyForm-Perimeter-1.0.0
 ---
 

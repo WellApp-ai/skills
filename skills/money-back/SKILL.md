@@ -1,6 +1,6 @@
 ---
 name: "money-back"
-description: "Answer \"does anyone owe me money?\" in one reply across every workspace of the person: unpaid customer invoices and money owed back (a supplier credit note never refunded, a possible VAT credit, a double debit, an expense paid for a company), each with its evidence. It sends a claim email or records an expense note for a lead the person picks. Use for \"does anyone owe me money?\", not who owes since when (accounts-receivable-aging)."
+description: "Answer \"does anyone owe me money?\" in one reply across every workspace of the person: unpaid customer invoices and money owed back (a supplier credit note never refunded, a possible VAT credit, a double debit, an expense paid for a company), each with its evidence. It sends a claim email or records an expense note for a lead the person picks. Use for what others owe me across workspaces; not aged per customer (accounts-receivable-aging)."
 license: PolyForm-Perimeter-1.0.0
 ---
 

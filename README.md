@@ -79,7 +79,6 @@ Ask for any of these by name. Several are setup steps another skill invokes on i
 | `close-books` | Drive the month-end close from open to sent to your accounting tool. | [View details →](docs/close-books.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/close-books.skill) |
 | `company-profile` | One look at a company tells you what it is to you, what is open, and what comes next. | [View details →](docs/company-profile.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/company-profile.skill) |
 | `compose-board` | The measures you name, arranged on one board that stores the question rather than the answer. | [View details →](docs/compose-board.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/compose-board.skill) |
-| `confirm-my-company` | Set the identity that tells your invoices from everyone else's. | [View details →](docs/confirm-my-company.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/confirm-my-company.skill) |
 | `connect-accounting` | Get your accounting tool connected, and confirm the feed is live. | [View details →](docs/connect-accounting.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/connect-accounting.skill) |
 | `connect-bank` | Get the bank feed in, and confirm it is really live. | [View details →](docs/connect-bank.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/connect-bank.skill) |
 | `connect-tools` | See what is connected, what is syncing, and what is missing. | [View details →](docs/connect-tools.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/connect-tools.skill) |
@@ -99,9 +98,7 @@ Ask for any of these by name. Several are setup steps another skill invokes on i
 | `fetch-missing-invoices` | Get the invoices missing for a month, from Gmail, supplier portals and the bank feed. | [View details →](docs/fetch-missing-invoices.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/fetch-missing-invoices.skill) |
 | `fetch-provider-exports` | Get the export file from a provider Well cannot connect to, without the manual download. | [View details →](docs/fetch-provider-exports.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/fetch-provider-exports.skill) |
 | `first-employer-setup` | The one-time employer setup list for your company's country, counted back from your start date, with links and contacts. | [View details →](docs/first-employer-setup.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/first-employer-setup.skill) |
-| `founder-own-pay` | Read the founder's own payslips, state gross pay, tax withheld, contributions and net pay per period beside the legal form and country on the own company record, and name the self-pay paperwork that goes with them. | [View details →](docs/founder-own-pay.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/founder-own-pay.skill) |
 | `fx-exposure` | See how much of your cash and receivables sit outside your reporting currency. | [View details →](docs/fx-exposure.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/fx-exposure.skill) |
-| `import-statement` | Drop a statement you already have, and get its transactions as records. | [View details →](docs/import-statement.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/import-statement.skill) |
 | `insurance-assessment` | Know which insurance you hold, what it covers and when it renews, with a brief item before each renewal. | [View details →](docs/insurance-assessment.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/insurance-assessment.skill) |
 | `insurance-switch` | Lay your insurance offers next to your current contract, and get the letter that ends it. | [View details →](docs/insurance-switch.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/insurance-switch.skill) |
 | `invite-teammates` | Get your teammates into the workspace, without leaving the conversation. | [View details →](docs/invite-teammates.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/invite-teammates.skill) |
@@ -121,17 +118,13 @@ Ask for any of these by name. Several are setup steps another skill invokes on i
 | `payroll-due-dates` | See what payroll and social obligations are coming, with the amount wherever a payslip carries one and whether the money already left the bank. | [View details →](docs/payroll-due-dates.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/payroll-due-dates.skill) |
 | `payroll-question` | Ask about payroll and get the cost or the pay, from your payslips. | [View details →](docs/payroll-question.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/payroll-question.skill) |
 | `payroll-year-end-pack` | Read every payslip for one calendar year, total gross pay, tax withheld, social contributions and net pay per contract and per month, name each month that has no payslip or no posted journal entry, and hand the year to your accountant through the close package. | [View details →](docs/payroll-year-end-pack.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/payroll-year-end-pack.skill) |
-| `personal-spending` | See what you spent on one category, such as groceries, this month against a usual month. | [View details →](docs/personal-spending.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/personal-spending.skill) |
 | `prefill-form-1099-nec` | Get one 1099-NEC per contractor back as a PDF with your own posted figures already in box 1, and the list of payees you cannot file for yet. | [View details →](docs/prefill-form-1099-nec.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/prefill-form-1099-nec.skill) |
 | `prefill-form-1120` | Get page 1 of your 1120 back as a PDF with your own book figures already in the boxes, and a list of every box left for your preparer. | [View details →](docs/prefill-form-1120.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/prefill-form-1120.skill) |
 | `prepare-exit-pack` | Read the final payslip for a leaver, state what it printed and what the contract says, and name the exit documents due and who sends each one. | [View details →](docs/prepare-exit-pack.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/prepare-exit-pack.skill) |
-| `rank-clients-by-ltv` | Rank your most valuable customers by lifetime value, over a year you name or their whole life. | [View details →](docs/rank-clients-by-ltv.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/rank-clients-by-ltv.skill) |
-| `reach-out-for-me` | Ask a contact or a colleague for a document, a quote or a slot by Gmail. | [View details →](docs/reach-out-for-me.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/reach-out-for-me.skill) |
 | `reconcile-hours-to-payslip` | Read one pay period's payslip lines for an hourly or part-time employee, state the hours, rate and amount on each line, name the overtime lines, and set the total against the hours the contract carries. | [View details →](docs/reconcile-hours-to-payslip.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/reconcile-hours-to-payslip.skill) |
 | `reconcile-payroll-month` | Read one month's payslips and the bank transactions that paid them, name every payslip with no matching debit and every payroll debit with no payslip, and categorise and post those debits as net salaries, employer social charges or wage withholding. | [View details →](docs/reconcile-payroll-month.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/reconcile-payroll-month.skill) |
 | `repost-journals` | Re-run the posting pipeline for the rows that were ready but never posted. | [View details →](docs/repost-journals.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/repost-journals.skill) |
 | `resolve-board` | A board you saved, drawn with today's figures rather than the day it was built. | [View details →](docs/resolve-board.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/resolve-board.skill) |
-| `reuse-invoice-design` | Drop one of your invoices and keep its look for every next invoice. | [View details →](docs/reuse-invoice-design.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/reuse-invoice-design.skill) |
 | `revenue-by-customer` | See what each customer billed in a period, ranked net of tax, with the part not placed on a client named. | [View details →](docs/revenue-by-customer.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/revenue-by-customer.skill) |
 | `runway` | Know how many months of cash you have at your current burn, with both sides of the division shown. | [View details →](docs/runway.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/runway.skill) |
 | `runway-stress-test` | See how long your cash lasts if a customer pays late, leaves, or you hire. | [View details →](docs/runway-stress-test.md) | [⬇ Install](https://github.com/WellApp-ai/skills/raw/main/dist/runway-stress-test.skill) |
@@ -215,7 +208,6 @@ Install the following official skills from Well. Instructions:
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/close-books/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/company-profile/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/compose-board/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/confirm-my-company/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/connect-accounting/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/connect-bank/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/connect-tools/SKILL.md
@@ -235,9 +227,7 @@ Install the following official skills from Well. Instructions:
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/fetch-missing-invoices/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/fetch-provider-exports/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/first-employer-setup/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/founder-own-pay/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/fx-exposure/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/import-statement/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/insurance-assessment/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/insurance-switch/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/invite-teammates/SKILL.md
@@ -257,17 +247,13 @@ Install the following official skills from Well. Instructions:
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/payroll-due-dates/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/payroll-question/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/payroll-year-end-pack/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/personal-spending/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/prefill-form-1099-nec/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/prefill-form-1120/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/prepare-exit-pack/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/rank-clients-by-ltv/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/reach-out-for-me/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/reconcile-hours-to-payslip/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/reconcile-payroll-month/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/repost-journals/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/resolve-board/SKILL.md
-    - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/reuse-invoice-design/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/revenue-by-customer/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/runway/SKILL.md
     - https://raw.githubusercontent.com/WellApp-ai/skills/refs/heads/main/skills/runway-stress-test/SKILL.md

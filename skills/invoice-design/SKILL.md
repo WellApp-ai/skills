@@ -1,6 +1,6 @@
 ---
 name: "invoice-design"
-description: "Choose how one invoice prints: its design, the ink it is set in, the language it speaks, and which of the workspace's own notes, tax rate and payment means it carries, over Well's MCP server, writing only what the user picks. This is a WRITE flow: the gallery writes the user's pick itself when they press Apply. Every option is read from this workspace's own records. It never sends anything to a customer. To only see the designs, use show-invoice-designs (on WhatsApp, this skill). Use to pick, change or keep an invoice's look or colours, not to create it (draft-invoice)."
+description: "Choose how one invoice prints: its design, the ink it is set in, the language it speaks, and which of the workspace's own notes, tax rate and payment means it carries, writing only what the user picks. This is a WRITE flow: the gallery writes the pick itself when the user presses Apply, and nothing is sent to a customer. The Show branch only reads: the design card of one invoice, with Well's eight designs each drawn with the real invoice inside it. The Reuse branch turns one of the user's invoices into the workspace's invoice design, saved only when the user keeps it. Needs a connected Well workspace and an invoice. Use to pick, change, reuse or keep an invoice's look or colours; not to create (draft-invoice)."
 license: PolyForm-Perimeter-1.0.0
 ---
 

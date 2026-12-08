@@ -13,7 +13,7 @@
 
 Ask about one customer and get their invoicing identity as Well holds it today: the legal name on the register, the registry number, the establishment being billed, the postal address and the VAT number, each shown with where the value came from.
 Every value is read from that customer's own company record in your workspace. Nothing is guessed from the company name. The company register and the European VAT check confirm or contradict what Well holds, and a public value never fills a row: a blank row means Well holds nothing, and a value the register gives is named beside it to confirm.
-Some details an electronic invoice needs have no home in Well yet, such as a routing address or a buyer reference. The read names those separately, so you are never asked for a value the product cannot keep. For the other side of the relationship, which company your own workspace is, ask `confirm-my-company` instead.
+Some details an electronic invoice needs have no home in Well yet, such as a routing address or a buyer reference. The read names those separately, so you are never asked for a value the product cannot keep. For the other side of the relationship, which company your own workspace is, ask `company-profile` instead.
 
 ## Required data in Well
 

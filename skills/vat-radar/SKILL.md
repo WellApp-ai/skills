@@ -1,6 +1,6 @@
 ---
 name: "vat-radar"
-description: "Read a workspace's VAT position from Well's data. Position questions on the running period use draft, validated and locked entries plus supplier and customer documents; filing and readiness questions, and months that have ended, use posted ledger VAT, or the same entries and documents when nothing is posted, and list unreliable invoices with fixes. It files nothing itself, names no printed box, and never says a refund is due. Load this skill before you write any text. Use: what to declare, deadlines, VAT owed, is a CFE return due, CA3 boxes; not to draft or file."
+description: "Read a workspace's VAT position from Well's data. Position questions on the running period use draft, validated and locked entries plus supplier and customer documents; filing and readiness questions, and months that have ended, use posted ledger VAT, or the same entries and documents when nothing is posted, and list unreliable invoices with fixes. It files nothing itself, names no printed box, and never says a refund is due. Load this skill before you write any text. Also says whether the company's CFE is owed, paid or late for a year and how much it is, gives its return date and where its proof sits. Use: what to declare, deadlines, VAT owed/deductible, CA3 boxes, the CFE; not to draft or file."
 license: PolyForm-Perimeter-1.0.0
 ---
 

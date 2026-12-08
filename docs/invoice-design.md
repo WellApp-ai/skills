@@ -18,6 +18,8 @@ An invoice is a document somebody outside the company reads, and how it is set i
 - **A Well workspace** (required). Every design option is read from it — its notes, its tax rates, its payment means — so the choice can never reach another workspace's records.
 - **An invoice to design** (required). The design is a property of one invoice, not of the workspace, so there has to be an invoice to carry it.
 - **A payment-link connector** (optional). Only needed for a hosted payment address on the document. Without one the invoice still prints, carrying bank coordinates instead.
+- **An invoice to show** (required). Each design is drawn with this invoice inside it, so there has to be one.
+- **One of your invoices as a PDF** (required). The PDF must carry a real text layer. A scanned picture of an invoice cannot be rebuilt, and the skill offers Well's own designs instead.
 
 ## FAQ
 
@@ -32,6 +34,24 @@ A: No. Every design derives totals and VAT from the same line items. The choice 
 
 **Q: Will the document carry a payment link?**
 A: Only when a connected connector can mint one for this workspace. The card reports that per connector, read from what the connection can actually reach rather than from the provider's catalogue.
+
+**Q: Does looking at the designs change my invoice?**
+A: No. The skill only shows the designs. Choosing one is a separate step that writes the design on the invoice.
+
+**Q: Why does my day note have an invoice design page?**
+A: An invoice waits for your yes. The page draws it in every design so you can pick one before it goes.
+
+**Q: Is my design shared with other workspaces?**
+A: No. A kept design is private to the workspace that kept it. Nothing here publishes it.
+
+**Q: What if the invoice is a supplier's?**
+A: The skill says so, and the logo and the legal mentions start removed. You can still keep the layout. A logo or a text you did not keep is never printed.
+
+**Q: Does keeping a design change invoices I already sent?**
+A: No. An issued invoice keeps the document it was issued with. Only new drafts open on the kept design, and a customer with a design of its own keeps it.
+
+**Q: What if the rebuild fails?**
+A: Nothing is saved, and the skill says why in one line. Well's own designs stay available, and you can drop another invoice.
 
 ---
 

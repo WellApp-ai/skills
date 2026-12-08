@@ -1,6 +1,6 @@
 ---
 name: "accounts-receivable-aging"
-description: "Answer \"which customers owe us money, and since when?\" from synced invoice data: every outstanding customer invoice bucketed into aging bands (current, 1-30, 31-60, 61-90, 90+ days past due). It answers first from the invoices Well already holds and asks for a missing connection after the answer. Use for « qui me doit de l'argent », who owes me money and since when; not rows (show-records)."
+description: "Answer \"which customers owe us money, and since when?\" from synced invoice data: every outstanding customer invoice bucketed into aging bands (current, 1-30, 31-60, 61-90, 90+ days past due). It answers first from the invoices Well already holds and asks for a missing connection after the answer. Use for who owes me money and since when, per customer; not refunds owed back (money-back)."
 license: PolyForm-Perimeter-1.0.0
 ---
 

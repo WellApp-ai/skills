@@ -1,6 +1,6 @@
 ---
 name: "revenue-by-customer"
-description: "Rank the customers a workspace billed in one period, using Well's MCP financial graph, read off the invoices this workspace issued, net of tax. Any window works. Well places the side of each invoice on the server; when it cannot, the answer lists the largest invoices of the period on both sides, ranks no customer from them, and asks nothing about a company. A missing connection is asked for after the answer. It answers first from the invoices Well already holds. Use for \"top clients\" or \"revenue by customer\", not lifetime value (rank-clients-by-ltv)."
+description: "Rank the customers a workspace billed in one period, read off the invoices it issued, net of tax, over Well's MCP financial graph. Any window works. It answers first from the invoices Well holds: when Well cannot place the side of an invoice, it lists the largest invoices of the period on both sides, ranks no customer, and asks nothing about a company. The lifetime value branch ranks customers by revenue LTV: average order value x monthly purchase frequency x expected lifespan, measured over up to five years of issued invoices and drawn as a bar chart, with no margin applied. Use for \"top clients\", \"revenue by customer\", \"our best customers\" or lifetime value per client."
 license: PolyForm-Perimeter-1.0.0
 ---
 

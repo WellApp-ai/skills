@@ -1,6 +1,6 @@
 ---
 name: "chase-late-invoices"
-description: "Rank overdue customer invoices by amount owed and lateness, look up each customer's contact info already stored in Well, and draft a ready-to-send chase message per customer, from real invoice data. It opens the draft as an email card; on WhatsApp it sends from the user's mailbox through the confirmation Well shows. It answers first from the invoices Well holds. It is for chasing, not just for who owes money. Use for \"who should I chase\", \"who to call today\" or a late-payment email."
+description: "Rank overdue customer invoices by amount owed and lateness, look up each customer's contact info already stored in Well, and draft a ready-to-send chase message per customer, from real invoice data. It opens the draft as an email card; on WhatsApp it sends from the user's mailbox through the confirmation Well shows. It answers first from the invoices Well holds. It is for chasing, not just for who owes money. Send the person three reminder email templates for an unpaid invoice as a PDF: a friendly reminder, a firm reminder and a formal notice, then a page of the French rules on late payment. No template carries a penalty or a fee line. Use for \"who should I chase\", \"who to call today\", a late-payment email or reminder templates."
 license: PolyForm-Perimeter-1.0.0
 ---
 

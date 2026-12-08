@@ -1,6 +1,6 @@
 ---
 name: "cash-forecast"
-description: "Chart settled month-end cash, then project a worst case from the workspace's own balances and trailing burn, counting only the inflows its bank shows arriving every month. Use when asked \"what will our cash look like\" or \"when do we hit zero\", or cash month by month."
+description: "Chart settled month-end cash, then project a worst case from the workspace's own balances and trailing burn, counting only the inflows its bank shows arriving every month. The cash of the next 13 weeks and the plan of the next 12 months with the dividend room are branches of it. Use for cash month by month, a forecast, 13 weeks or a year ahead, a dividend; not months left."
 license: PolyForm-Perimeter-1.0.0
 ---
 

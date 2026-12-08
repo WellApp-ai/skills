@@ -19,6 +19,7 @@ Well places the side of each invoice on the server, never from a party name. Whe
 
 - **Invoicing or accounting connector** (required). This is where the invoices your workspace issued, and the customers they were addressed to, come from.
 - **A period to rank** (optional). Name a month, a year, a quarter, a date range or a stretch such as the last 12 months, and that window is the one ranked. With none named, the default is the last complete calendar month.
+- **Invoicing / accounting connector** (required). This is where your issued customer invoices come from.
 
 ## FAQ
 
@@ -36,6 +37,21 @@ A: Well places the side of each invoice on the server and never asks you to pick
 
 **Q: Is the ranking always complete?**
 A: One read returns at most 500 invoices. When the period holds more, the skill says so, reports the share it covered as a floor rather than a total, and offers a shorter period.
+
+**Q: How is lifetime value calculated?**
+A: Average order value times monthly purchase frequency times the expected lifespan in months. The average order value is a customer's invoiced revenue net of tax divided by its number of invoices, and the frequency is its invoices per month since its first invoice.
+
+**Q: How does it decide a customer has churned?**
+A: A customer counts as churned when no invoice has followed for twice its usual interval between invoices, and at least three months. The lifespan is one over the monthly churn across your customers, capped at five years.
+
+**Q: Does it include margin or costs?**
+A: No. It is a revenue lifetime value: what a customer is expected to bill over its life. Taking margin into account would need your cost per customer, which invoices alone do not carry.
+
+**Q: Does it count unpaid invoices?**
+A: Yes. It counts every invoice you issued and did not cancel, net of tax, with credit notes taken off. Payment status plays no part, so a customer is not counted as lost because one payment is late.
+
+**Q: Can it rank by something else?**
+A: Yes. Ask for a shorter window or a currency and the ranking is measured again over it.
 
 ---
 

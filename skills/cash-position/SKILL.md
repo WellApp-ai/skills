@@ -1,6 +1,6 @@
 ---
 name: "cash-position"
-description: "Answer \"how much cash do we have right now?\" with the total of your real bank balances, never invested cash, computed from the workspace's own accounts, every rule it rests on visible and repairable. Use for cash now: a bank balance, « la page des soldes » or its link, a cash chart; not runway."
+description: "Answer \"how much cash do we have right now?\" with the total of your real bank balances, never invested cash, computed from the workspace's own accounts, every rule it rests on visible and repairable. Also gives where the company's cash is placed (Spiko, Plaid) and places one Spiko order the user decided on. It answers « la page des soldes » and a cash chart. Use for cash now: a bank balance, the balances page or a cash chart; or where cash is placed."
 license: PolyForm-Perimeter-1.0.0
 ---
 

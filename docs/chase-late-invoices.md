@@ -19,6 +19,7 @@ Nothing is sent automatically. Every message comes back as a draft for you to re
 
 - **Invoicing connector** (required). This is where your issued customer invoices and their payment status come from.
 - **Gmail** (recommended). Where drafting is available, Well prepares the email for your own mailbox. Otherwise, each email card opens the draft in your mail app.
+- **Your own company** (optional). With it, the templates are signed with your company's name.
 
 ## FAQ
 
@@ -33,6 +34,12 @@ A: From the company record already stored in Well for that customer: its saved e
 
 **Q: What about invoices it cannot rank?**
 A: They are named, not chased. An invoice with no due date, a payment status Well could not work out, a balance that is missing, or a settlement the source system claims but the bank has not matched in full is listed on its own line with a count, and no message is drafted from it.
+
+**Q: Is the 40 € indemnity always due?**
+A: Between professionals, yes: a professional who pays late owes it by law, for each late invoice (Code de commerce, articles L. 441-10 and D. 441-5). A private customer does not owe it. The reminder templates do not claim it: a reminder asks for the payment, and names no penalty and no fee.
+
+**Q: Does Well send the reminders?**
+A: Not from these templates: you copy them. To chase a real overdue invoice, ask Well who to chase, and it drafts the email from the invoice; it leaves only on your confirmation.
 
 ---
 

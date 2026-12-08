@@ -1,6 +1,6 @@
 ---
 name: "missing-receipts"
-description: "Find invoices with no source document, hand a missing receipt to a browser skill or the Chrome extension, draft a vendor email for a picked transaction, and match a receipt photo or PDF to its payment. This is a WRITE flow: it attaches a receipt only to the payment the user picks and sends no vendor email the person did not confirm. Use for \"find missing receipts\" or \"here is a receipt\": bank debits with no paperwork."
+description: "Find invoices with no source document, hand a missing receipt to a browser skill or the Chrome extension, draft a vendor email for a picked transaction, and match a receipt photo or PDF to its payment. This is a WRITE flow: it attaches a receipt only to the payment the user picks and sends no vendor email the person did not confirm. Use to find a missing receipt for a bank debit or match a receipt photo or PDF to its payment."
 license: PolyForm-Perimeter-1.0.0
 ---
 

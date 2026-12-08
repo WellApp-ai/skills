@@ -1,6 +1,6 @@
 ---
 name: "close-books"
-description: "Drive a month-end close for a Well workspace from open to sent: read what blocks it, clear the blockers one at a time, prepare the package, mint the approval offer, and once it locks, send the entries to the connected accounting tool. A \"just show me\" ask reads the state and starts nothing. Otherwise this is a WRITE flow: it shows the state before every step and asks first before retrying reconciliation or queuing a vendor invoice fetch. It never locks the period itself; the final approval is a first-party click in Well. Use when asked to \"close the books\", \"close March\" or \"what's left to close the period\"."
+description: "Drive a month-end close for a Well workspace from open to sent: read what blocks it, clear the blockers one at a time, prepare the package, mint the approval offer, and once it locks, send the entries to the connected accounting tool. A \"just show me\" ask reads the state and starts nothing. Otherwise this is a WRITE flow: it shows the state before every step and asks first before retrying reconciliation or queuing a vendor invoice fetch. It never locks the period itself; the final approval is a first-party click in Well. A month-end checks ask runs the four back-office checks of the last ended month into one read-only table and closes nothing. Use for \"close the books\", \"close March\" or my month-end checks; not the year close."
 license: PolyForm-Perimeter-1.0.0
 ---
 

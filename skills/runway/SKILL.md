@@ -1,6 +1,6 @@
 ---
 name: "runway"
-description: "Answer \"how much runway do we have?\" using Well's MCP financial graph: months of cash left, from the workspace's own balances and its own trailing burn, divided by the server, with both figures and every rule they rest on visible and repairable. Requires a connected Well workspace with bank data; if none is connected, this skill guides the user to connect one first. Use when asked \"what is my runway\" or \"when do we run out of cash\", not a what-if."
+description: "Answer \"how much runway do we have?\" using Well's MCP financial graph: months of cash left, from the workspace's own balances and its own trailing burn, divided by the server, with both figures and every rule they rest on visible and repairable. Requires a connected Well workspace with bank data; if none is connected, this skill guides the user to connect one first. Use for \"what is my runway\", \"how many months of cash are left\"; not a forecast (cash-forecast)."
 license: PolyForm-Perimeter-1.0.0
 ---
 

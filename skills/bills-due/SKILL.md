@@ -1,6 +1,6 @@
 ---
 name: "bills-due"
-description: "Answer \"what bills are coming due, and how much do they add up to by date?\" from Well's MCP financial graph: every bill the workspace still owes, ordered by due date, with a running total. It answers first from the invoices Well holds and asks for a missing connection after the answer. Use for how much falls due by when, not to see the bills as rows (show-records)."
+description: "Answer \"what bills are coming due, and how much do they add up to by date?\" from Well's MCP financial graph: every bill the workspace still owes, ordered by due date, with a running total. It answers first from the invoices Well holds and asks for a missing connection after the answer. Also lists the transfers to make this week (« quels virements je dois faire cette semaine ? ») to bring each bank account back to the level the person set. Use for what falls due by when, bill by bill, or this week's transfers; not rows (show-records)."
 license: PolyForm-Perimeter-1.0.0
 ---
 
