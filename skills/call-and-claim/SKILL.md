@@ -1,6 +1,6 @@
 ---
 name: "call-and-claim"
-description: "Claim a refund or a compensation from one business for one purchase or service, such as a delayed flight or an order never delivered. It reads the evidence in Well first, names a right only when every fact it needs is held, prepares the call as a script and writes the claim email. It places no call and sends nothing without the person's confirmation. Use to claim compensation or a refund, or for what to say on the call; not a subscription debit."
+description: "Claim a refund or a compensation from one business for one purchase or service, such as a delayed flight or an order never delivered. It reads the evidence in Well first, names a right only when every fact it needs is held, prepares the call as a script and writes the claim email. It places no call and sends nothing without the person's confirmation. For a booked flight or train the carrier cancelled or made the person miss, it first has Well read the next departures, with the refund as the other choice. Use to claim a refund or compensation, for the call script, or after a cancelled or missed trip."
 license: PolyForm-Perimeter-1.0.0
 ---
 

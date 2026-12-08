@@ -1,6 +1,6 @@
 ---
 name: "payroll-due-dates"
-description: "Read the payslips Well holds for the months you pin, say which legs of each payroll run already left the bank, and set the rest against a dated payroll and social deadline reference. It never files, signs or pays: it names what is due and hands the filing to you or your bureau. Use for payroll deadlines (\"when is the 941 due\", F24, DSN, DmfA), not for a filing."
+description: "Read the payslips Well holds for the months you pin, say which legs of each payroll run already left the bank, and set the rest against a dated payroll and social deadline reference. It never files or signs, and starts net salaries only on your ask, for approval at your bank. Use for payroll deadlines (\"when is the 941 due\", F24, DSN, DmfA), not for a filing."
 license: PolyForm-Perimeter-1.0.0
 ---
 

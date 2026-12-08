@@ -14,7 +14,7 @@
 Ask what payroll owes next and you normally check the payroll engine for its own dates, the social office portal for its own, and a folder of insurer letters for the rest. This skill puts them on one dated list for the company you pinned, in the country your accounting settings carry.
 The amounts come from the payslips Well holds. Tax withheld and social contributions are read off the payslip header, so a deposit or a declaration that settles what a payslip withheld can be shown with a real figure beside it. Whether that money already left is read from the payslip transactions: each one links a payslip to a bank transaction and says which leg it paid, net pay, an employee deduction, an employer charge or a fee. A leg with a linked transaction is already out. A leg with none is still outstanding, and the list says which.
 The dates themselves are a written reference this skill carries, not a live feed. Nothing in the product subscribes to an authority calendar, so a threshold that moves moves without the skill noticing. Every date is presented as something to confirm with the authority or the bureau before acting on it, and a date the source itself flags as unsettled keeps that flag.
-It is deliberately narrow about what it will not do. It never files, signs, transmits or prefills anything, and it moves no money. It does not decide which deposit or filing frequency an authority assigned you: the threshold is quoted, and your own withheld amounts are summed beside it so you can see where you sit, which is not the same as a determination. Lump sums such as double pécule, the TFR provision and a thirteenth month have no accrual record in Well, so any figure for them is arithmetic over past payslips and is labelled an estimate. And payslip line vocabulary is mapped for France and the United States only, so a German, Belgian, Italian or Spanish run relies on what the payslip header and the bank show rather than on mapped lines.
+It is deliberately narrow about what it will not do. It never files, signs, transmits or prefills anything, and it moves no money to an authority, an insurer or a bureau: the one payment it starts is the net salary series, on the owner's or an admin's ask. It does not decide which deposit or filing frequency an authority assigned you: the threshold is quoted, and your own withheld amounts are summed beside it so you can see where you sit, which is not the same as a determination. Lump sums such as double pécule, the TFR provision and a thirteenth month have no accrual record in Well, so any figure for them is arithmetic over past payslips and is labelled an estimate. And payslip line vocabulary is mapped for France and the United States only, so a German, Belgian, Italian or Spanish run relies on what the payslip header and the bank show rather than on mapped lines.
 
 ## Required data in Well
 
@@ -33,7 +33,7 @@ A: United States: the EFTPS federal tax deposit, 941, 940, NYS-1, NYS-45, the Ne
 A: No. This skill never files, signs or transmits a statutory return, a deposit or a declaration. Not to the IRS, ELSTER, ONSS, INPS, INAIL, the Seguridad Social, URSSAF, net-entreprises or any other authority. It reads, checks, reconciles, reminds and prepares the hand-off. You or your bureau click submit. This skill has no prefill path and opens no portal form for you.
 
 **Q: Does it pay anything?**
-A: No. Well moves no money to an authority, an insurer or a bureau. It says what is due and whether a matching debit is already in the bank.
+A: Only the net salaries, when the owner or an admin asks: see the next answers. Well moves no money to an authority, an insurer or a bureau. For those, it says what is due and whether a matching debit is already in the bank.
 
 **Q: Where do the dates come from?**
 A: They are a written reference carried inside the skill. They are not a live feed from any authority, and nothing in the product re-verifies them when a threshold or a filing date moves. Treat every date as something to confirm with the authority or your bureau before acting. Where the source itself flags a date as unsettled, the answer keeps that flag.
@@ -43,6 +43,9 @@ A: No. Thresholds such as the EFTPS lookback, the NYS-1 700 dollar trigger, the 
 
 **Q: How does it know something was already paid?**
 A: From the payslip transactions. Each links a payslip to a bank transaction and says which leg it settled: net pay, an employee deduction, an employer charge or a fee. A leg with a link is reported as out, a leg without one as outstanding. An obligation no payslip covers has no link to read, so it is reported as unknown rather than as unpaid.
+
+**Q: Can Well pay the salaries?**
+A: Yes, the net pay only, and only when the owner or an admin asks. Well starts one transfer per employee for the net to pay of their payslip, to the employee's own bank details, and you approve each one at your own bank, one after the other, on one page. Nothing leaves before you do. Social contributions, tax withheld and every deposit to an authority stay out: in France the DSN direct debit takes them.
 
 **Q: What about double pécule, TFR and a thirteenth month?**
 A: They are named on the calendar, and any amount beside them is an estimate. Well holds no accrual or provision record, so a figure for a lump sum is arithmetic over past payslips and is labelled as such. It is never presented as a ledger amount and never posted anywhere.
