@@ -162,6 +162,8 @@ If you use Claude Code, this repository is a plugin marketplace. One install wir
 
 You'll be asked to sign in to Well the first time a skill needs your data.
 
+The plugin also ships one hook. When Claude is about to make a claude.ai artifact, Claude Code asks you first: allow it, or decline and Claude makes a Well Page instead.
+
 ### Codex CLI plugin
 
 If you use Codex CLI, this repository is also a Codex plugin. One install wires up every skill and the Well connection:
